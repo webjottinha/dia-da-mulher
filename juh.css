@@ -1,0 +1,46 @@
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial, sans-serif;
+    background:#ffb6c1;
+}
+
+/* container central */
+.container{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* moldura coração */
+.moldura-coracao{
+    width:150px;
+    height:150px;
+    margin:auto;
+    background:red;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    clip-path: path("M75 130 L10 60 A40 40 0 0 1 75 30 A40 40 0 0 1 140 60 Z");
+}
+
+/* imagem dentro do coração */
+.moldura-coracao img{
+    width:130px;
+    height:130px;
+    object-fit:cover;
+    clip-path: path("M75 130 L10 60 A40 40 0 0 1 75 30 A40 40 0 0 1 140 60 Z");
+}
+
+h2{
+    color:#e6004c;
+}
+
+p{
+    color:#444;
+}
